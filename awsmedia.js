@@ -101,3 +101,4 @@ var req = [
 }
 
 ];
+var title = "AWS Media Services";
